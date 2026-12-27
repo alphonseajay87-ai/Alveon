@@ -1,0 +1,22 @@
+/* Jellyfin screens only: title page, episode list, settings, home tiles. Sized for a TV remote. */
+.jfbg { position: fixed; top: 0; right: 0; width: 72%; height: 78vh; object-fit: cover; opacity: .45; z-index: 0; pointer-events: none;
+  -webkit-mask-image: radial-gradient(ellipse at 75% 20%, #000 30%, transparent 72%); }
+.jfd > :not(.jfbg) { position: relative; z-index: 1; }
+.jfd .jfbox { gap: 40px; align-items: flex-end; min-height: 52vh; padding-bottom: 32px; }
+.jfd .jfp { width: min(230px, 24vw); border-radius: 12px; box-shadow: 0 24px 60px rgba(0,0,0,.7); }
+.jfd .jft h2 { font-size: 2.6em; line-height: 1.05; letter-spacing: -.02em; max-width: 18ch; margin-bottom: 14px; }
+.jfd .jft .meta { gap: 22px; font-variant-numeric: tabular-nums; }
+.jfd .jft p { color: #d4d4d4; line-height: 1.55; max-width: 62ch; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+.jfd .actions { display: flex; gap: 14px; margin-top: 22px; }
+.jfd .actions .btn { min-width: 150px; justify-content: center; }
+.jfd .actions .btn:focus, #jf-form .btn:focus { transform: scale(1.07); box-shadow: 0 10px 30px rgba(255,255,255,.2); }
+.jfd .seasonbar { display: flex; align-items: center; gap: 18px; padding: 0 var(--pad) 16px; }
+.jfd .epcount { color: var(--mut); }
+.jfd .ep:focus { background: rgba(255,255,255,.12); transform: scale(1.03); }
+#jf-form label { display: block; margin-bottom: 14px; color: var(--mut); }
+#jf-form input { display: block; box-sizing: border-box; width: 100%; margin-top: 6px; padding: 12px 14px; border-radius: 10px;
+  border: 2px solid var(--line); background: #111; color: var(--fg); font: inherit; }
+#jf-form input:focus { border-color: #fff; background: #1c1c1c; }
+#jf-form .btn { display: block; width: 100%; margin-top: 10px; }
+#jf-setup .pic, #jf-reload .pic, #jf-retry .pic { display: flex; align-items: center; justify-content: center; text-align: center;
+  padding: 12px; box-sizing: border-box; border: 2px dashed rgba(255,255,255,.28); background: transparent; }
